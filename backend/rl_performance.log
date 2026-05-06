@@ -1,0 +1,304 @@
+2026-05-03 23:30:36,476 [RL] No Q-table found — using defaults
+2026-05-03 23:34:13,747 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-03 23:44:28,498 [RL] No Q-table found — using defaults
+2026-05-03 23:45:32,538 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-03 23:45:52,135 [RL] No Q-table found — using defaults
+2026-05-03 23:46:22,442 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-03 23:46:28,569 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-03 23:46:35,259 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=False reward=-0.50
+2026-05-03 23:46:41,413 [RL] FEEDBACK | accuracy=0.75 state=high action=medium correct=True reward=+0.70
+2026-05-03 23:46:55,978 [RL] FEEDBACK | accuracy=0.60 state=medium action=medium correct=False reward=-0.50
+2026-05-03 23:47:00,635 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=True reward=+0.70
+2026-05-03 23:47:09,607 [RL] FEEDBACK | accuracy=0.57 state=medium action=medium correct=False reward=-0.50
+2026-05-03 23:47:58,054 [RL] FEEDBACK | accuracy=0.57 state=medium action=medium correct=False reward=-0.50
+2026-05-03 23:48:02,321 [RL] FEEDBACK | accuracy=0.56 state=medium action=medium correct=True reward=+0.70
+2026-05-03 23:48:08,767 [RL] FEEDBACK | accuracy=0.60 state=medium action=medium correct=True reward=+0.70
+2026-05-03 23:48:33,809 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:48:39,311 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:48:44,718 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:50:02,557 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:51:35,539 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:53:08,546 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:54:41,541 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-03 23:55:53,364 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-03 23:57:33,585 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-03 23:59:33,589 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:00:58,267 [RL] Loaded Q-table from disk
+2026-05-04 00:02:58,197 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-04 00:03:03,999 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:03:21,713 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=True reward=+0.70
+2026-05-04 00:04:10,033 [RL] FEEDBACK | accuracy=0.67 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:04:12,057 [RL] FEEDBACK | accuracy=0.67 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:04:59,871 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:05:01,890 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:05:34,094 [RL] FEEDBACK | accuracy=0.38 state=low action=hard correct=True reward=+1.00
+2026-05-04 00:05:37,696 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 00:05:53,358 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-04 00:05:59,330 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:06:05,680 [RL] FEEDBACK | accuracy=0.33 state=low action=medium correct=False reward=-0.50
+2026-05-04 00:06:08,745 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 00:09:50,048 [RL] Loaded Q-table from disk
+2026-05-04 00:12:02,630 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-04 00:12:09,105 [RL] FEEDBACK | accuracy=1.00 state=high action=hard correct=True reward=+1.00
+2026-05-04 00:12:17,004 [RL] FEEDBACK | accuracy=1.00 state=high action=hard correct=True reward=+1.00
+2026-05-04 00:12:27,104 [RL] FEEDBACK | accuracy=0.75 state=high action=hard correct=False reward=-0.20
+2026-05-04 00:12:36,884 [RL] FEEDBACK | accuracy=0.60 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:12:43,688 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:12:50,356 [RL] FEEDBACK | accuracy=0.43 state=low action=medium correct=False reward=-0.50
+2026-05-04 00:12:58,884 [RL] FEEDBACK | accuracy=0.38 state=low action=medium correct=False reward=-0.50
+2026-05-04 00:13:02,513 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 00:15:12,544 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:15:15,538 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:17:15,537 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:17:18,534 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:17:25,552 [RL] Loaded Q-table from disk
+2026-05-04 00:17:28,461 [RL] Loaded Q-table from disk
+2026-05-04 00:19:24,634 [RL] Loaded Q-table from disk
+2026-05-04 00:19:27,985 [RL] Loaded Q-table from disk
+2026-05-04 00:19:29,258 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:19:29,269 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:19:29,271 [RL] DECISION | accuracy=0.50 state=medium action=hard (explore) level=pro | Q-values={"easy": 0.3, "medium": 0.3930311805194528, "hard": 0.5342432739828129}
+2026-05-04 00:19:29,274 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.3930311805194528, "hard": 0.5342432739828129}
+2026-05-04 00:19:30,498 [RL] DECISION | accuracy=0.50 state=medium action=medium (explore) level=intermediate | Q-values={"easy": 0.3, "medium": 0.3930311805194528, "hard": 0.5342432739828129}
+2026-05-04 00:21:29,535 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:21:32,498 [RL] DECISION | accuracy=0.50 state=medium action=hard (explore) level=pro | Q-values={"easy": 0.3, "medium": 0.3518099571259607, "hard": 0.5342432739828129}
+2026-05-04 00:21:32,539 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:21:35,498 [RL] DECISION | accuracy=0.50 state=medium action=medium (explore) level=intermediate | Q-values={"easy": 0.3, "medium": 0.3147108560718178, "hard": 0.5342432739828129}
+2026-05-04 00:23:35,765 [RL] FEEDBACK | accuracy=0.50 state=medium action=medium correct=False reward=-0.50
+2026-05-04 00:29:32,414 [RL] Loaded Q-table from disk
+2026-05-04 00:29:33,133 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.5342432739828129}
+2026-05-04 00:30:00,923 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.5342432739828129}
+2026-05-04 00:38:06,459 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.5342432739828129}
+2026-05-04 00:38:10,444 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.3700 -> 0.4030
+2026-05-04 00:38:10,452 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 00:38:12,945 [RL] DECISION | accuracy=0.00 state=low action=easy (exploit) level=beginner | Q-values={"easy": 1.0, "medium": 0.43486784400999995, "hard": 0.40299999999999997}
+2026-05-04 00:38:14,284 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 00:38:39,864 [RL] Loaded Q-table from disk
+2026-05-04 00:38:52,216 [RL] Loaded Q-table from disk
+2026-05-04 00:39:13,111 [RL] Loaded Q-table from disk
+2026-05-04 00:39:15,690 [RL] Loaded Q-table from disk
+2026-05-04 00:39:42,935 [RL] Loaded Q-table from disk
+2026-05-04 00:39:45,404 [RL] Loaded Q-table from disk
+2026-05-04 00:40:35,639 [RL] DECISION | accuracy=0.50 state=medium action=hard (explore) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.5342432739828129}
+2026-05-04 00:40:43,246 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.5342432739828129}
+2026-05-04 00:41:33,536 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.5342 -> 0.5089
+2026-05-04 00:41:33,538 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:41:36,506 [RL] DECISION | accuracy=0.50 state=medium action=easy (explore) level=beginner | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.5089008412429847}
+2026-05-04 00:41:37,556 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 00:41:37,616 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.5089 -> 0.4838
+2026-05-04 00:41:37,619 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 00:41:39,497 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.4838118328305549}
+2026-05-04 00:47:53,296 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.4838118328305549}
+2026-05-04 00:47:56,017 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.4030 -> 0.4327
+2026-05-04 00:47:56,024 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 00:47:58,526 [RL] DECISION | accuracy=0.00 state=low action=easy (exploit) level=beginner | Q-values={"easy": 1.0, "medium": 0.43486784400999995, "hard": 0.4327}
+2026-05-04 00:47:59,212 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 00:58:07,447 [RL] Loaded Q-table from disk
+2026-05-04 00:58:12,183 [RL] Loaded Q-table from disk
+2026-05-04 01:06:13,929 [RL] Loaded Q-table from disk
+2026-05-04 01:06:16,597 [RL] Loaded Q-table from disk
+2026-05-04 01:06:30,050 [RL] DECISION | accuracy=0.50 state=medium action=hard (explore) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.4838118328305549}
+2026-05-04 01:06:34,474 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.4327 -> 0.4594
+2026-05-04 01:06:34,477 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:06:36,973 [RL] DECISION | accuracy=0.00 state=low action=easy (exploit) level=beginner | Q-values={"easy": 1.0, "medium": 0.43486784400999995, "hard": 0.45942999999999995}
+2026-05-04 01:06:38,631 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:06:38,693 [RL] Question parse failed | level=beginner | error=Extra data: line 8 column 1 (char 351) | raw='{\n  "question": "What does Article 14 of the Indian Constitution guarantee?",\n  "options": ["Equality before the law", "Freedom of speech and expression", "Right to life and liberty", "Right to education"],\n  "correct": 0,\n  "explanation": "Article 14 guarantees equality before the law and equal pro'
+2026-05-04 01:09:03,056 [RL] Loaded Q-table from disk
+2026-05-04 01:09:13,293 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.4838118328305549}
+2026-05-04 01:09:15,804 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.4594 -> 0.4835
+2026-05-04 01:09:15,808 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:09:18,320 [RL] DECISION | accuracy=0.00 state=low action=easy (exploit) level=beginner | Q-values={"easy": 1.0, "medium": 0.43486784400999995, "hard": 0.48348699999999994}
+2026-05-04 01:09:19,637 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:09:19,711 [RL] Question parse failed | level=beginner | error=Extra data: line 8 column 1 (char 267) | raw='{\n  "question": "What is the name of the introductory part of the Indian Constitution?",\n  "options": ["Preamble", "Article", "Section", "Chapter"],\n  "correct": 0,\n  "explanation": "The Preamble is an introductory part that sets the context of the Constitution."\n}\n\n{\n  "question": "Which Article of'
+2026-05-04 01:13:38,497 [RL] Loaded Q-table from disk
+2026-05-04 01:13:51,421 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.4838118328305549}
+2026-05-04 01:13:54,514 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:14:00,971 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.4835 -> 0.5051
+2026-05-04 01:14:00,975 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:14:06,421 [RL] Q-UPDATE | state=medium action=hard reward=+1.00 next_state=medium | Q[medium][hard]: 0.4838 -> 0.5790
+2026-05-04 01:14:06,425 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=True reward=+1.00
+2026-05-04 01:14:18,429 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.5051 -> 0.5246
+2026-05-04 01:14:18,435 [RL] FEEDBACK | accuracy=0.33 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:14:24,024 [RL] Q-UPDATE | state=medium action=hard reward=+1.00 next_state=medium | Q[medium][hard]: 0.5790 -> 0.6732
+2026-05-04 01:14:24,029 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=True reward=+1.00
+2026-05-04 01:14:27,905 [RL] Q-UPDATE | state=low action=hard reward=-0.20 next_state=low | Q[low][hard]: 0.5246 -> 0.5422
+2026-05-04 01:14:27,909 [RL] FEEDBACK | accuracy=0.40 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:14:32,724 [RL] Q-UPDATE | state=medium action=hard reward=+1.00 next_state=medium | Q[medium][hard]: 0.6732 -> 0.7665
+2026-05-04 01:14:32,728 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=True reward=+1.00
+2026-05-04 01:14:36,400 [RL] Q-UPDATE | state=medium action=hard reward=+1.00 next_state=medium | Q[medium][hard]: 0.7665 -> 0.8588
+2026-05-04 01:14:36,405 [RL] FEEDBACK | accuracy=0.57 state=medium action=hard correct=True reward=+1.00
+2026-05-04 01:14:39,755 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.8588 -> 0.8302
+2026-05-04 01:14:39,760 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:14:45,423 [RL] Q-UPDATE | state=medium action=hard reward=+1.00 next_state=medium | Q[medium][hard]: 0.8302 -> 0.9219
+2026-05-04 01:14:45,429 [RL] FEEDBACK | accuracy=0.56 state=medium action=hard correct=True reward=+1.00
+2026-05-04 01:14:49,176 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.9219 -> 0.8927
+2026-05-04 01:14:49,181 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:15:16,053 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.8926787652188297}
+2026-05-04 01:15:20,283 [RL] Loaded Q-table from disk
+2026-05-04 01:15:21,212 [RL] DECISION | accuracy=0.50 state=medium action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.8926787652188297}
+2026-05-04 01:15:23,166 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:16:52,529 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:17:18,713 [RL] Loaded Q-table from disk
+2026-05-04 01:20:07,879 [RL] Loaded Q-table from disk
+2026-05-04 01:20:32,855 [RL] Loaded Q-table from disk
+2026-05-04 01:20:35,653 [RL] Loaded Q-table from disk
+2026-05-04 01:21:03,044 [RL] Loaded Q-table from disk
+2026-05-04 01:21:03,574 [RL] FEEDBACK | accuracy=0.00 state=low action=hard correct=False reward=-0.20
+2026-05-04 01:21:13,841 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:22:50,692 [RL] Loaded Q-table from disk
+2026-05-04 01:23:01,387 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:26:04,283 [RL] Loaded Q-table from disk
+2026-05-04 01:27:02,124 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:27:04,785 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:27:17,927 [RL] FEEDBACK | accuracy=1.00 state=high action=hard correct=True reward=+1.00
+2026-05-04 01:27:21,186 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:30:34,540 [RL] Loaded Q-table from disk
+2026-05-04 01:30:36,640 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.8927 -> 0.8638
+2026-05-04 01:30:36,649 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:30:39,509 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.8637519775666415}
+2026-05-04 01:30:39,565 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.8638 -> 0.8351
+2026-05-04 01:30:39,568 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:30:42,501 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.835114457790975}
+2026-05-04 01:32:03,563 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.8351 -> 0.8068
+2026-05-04 01:32:03,606 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:32:06,503 [RL] DECISION | accuracy=0.50 state=medium -> action=easy (explore) level=beginner | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.8067633132130653}
+2026-05-04 01:32:07,386 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 01:32:07,438 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.8068 -> 0.7787
+2026-05-04 01:32:07,441 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:32:09,499 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.7786956800809346}
+2026-05-04 01:33:00,682 [RL] Loaded Q-table from disk
+2026-05-04 01:33:11,264 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.7786956800809346}
+2026-05-04 01:34:36,531 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.7787 -> 0.7509
+2026-05-04 01:34:36,535 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:34:39,509 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.7509087232801253}
+2026-05-04 01:34:39,541 [RL] Q-UPDATE | state=medium action=hard reward=-0.20 next_state=medium | Q[medium][hard]: 0.7509 -> 0.7234
+2026-05-04 01:34:39,546 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-0.20
+2026-05-04 01:34:42,504 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (exploit) level=pro | Q-values={"easy": 0.3, "medium": 0.2813216651230892, "hard": 0.723399636047324}
+2026-05-04 01:35:46,039 [RL] No Q-table found â€” using defaults
+2026-05-04 01:36:08,620 [RL] Q-UPDATE | state=medium action=hard reward=-1.00 next_state=medium | Q[medium][hard]: 0.6000 -> 0.5300
+2026-05-04 01:36:08,624 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-1.00
+2026-05-04 01:36:12,177 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.3, "medium": 1.0, "hard": 0.53}
+2026-05-04 01:36:16,389 [RL] Q-UPDATE | state=low action=medium reward=-0.50 next_state=low | Q[low][medium]: 0.5000 -> 0.4900
+2026-05-04 01:36:16,391 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-04 01:36:18,895 [RL] DECISION | accuracy=0.00 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 1.0, "medium": 0.49, "hard": 0.2}
+2026-05-04 01:36:23,796 [RL] Q-UPDATE | state=medium action=easy reward=+0.30 next_state=medium | Q[medium][easy]: 0.3000 -> 0.3900
+2026-05-04 01:36:23,797 [RL] FEEDBACK | accuracy=0.50 state=medium action=easy correct=True reward=+0.30
+2026-05-04 01:36:26,311 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.39, "medium": 1.0, "hard": 0.53}
+2026-05-04 01:36:28,269 [RL] Q-UPDATE | state=medium action=medium reward=+0.70 next_state=medium | Q[medium][medium]: 1.0000 -> 1.0600
+2026-05-04 01:36:28,273 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=True reward=+0.70
+2026-05-04 01:36:30,776 [RL] DECISION | accuracy=0.67 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.39, "medium": 1.06, "hard": 0.53}
+2026-05-04 01:36:33,246 [RL] Q-UPDATE | state=high action=medium reward=+0.70 next_state=high | Q[high][medium]: 0.5000 -> 0.6280
+2026-05-04 01:36:33,249 [RL] FEEDBACK | accuracy=0.75 state=high action=medium correct=True reward=+0.70
+2026-05-04 01:36:35,757 [RL] DECISION | accuracy=0.75 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 0.628, "hard": 1.2}
+2026-05-04 01:36:38,570 [RL] Q-UPDATE | state=high action=hard reward=+1.00 next_state=high | Q[high][hard]: 1.2000 -> 1.2880
+2026-05-04 01:36:38,572 [RL] FEEDBACK | accuracy=0.80 state=high action=hard correct=True reward=+1.00
+2026-05-04 01:36:41,076 [RL] DECISION | accuracy=0.80 state=high -> action=hard (explore) level=pro | Q-values={"easy": 0.1, "medium": 0.628, "hard": 1.288}
+2026-05-04 01:36:43,576 [RL] Q-UPDATE | state=high action=hard reward=+1.00 next_state=high | Q[high][hard]: 1.2880 -> 1.3751
+2026-05-04 01:36:43,579 [RL] FEEDBACK | accuracy=0.83 state=high action=hard correct=True reward=+1.00
+2026-05-04 01:36:46,076 [RL] DECISION | accuracy=0.83 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 0.628, "hard": 1.3751200000000001}
+2026-05-04 01:36:47,325 [RL] Q-UPDATE | state=medium action=hard reward=-1.00 next_state=medium | Q[medium][hard]: 0.5300 -> 0.4724
+2026-05-04 01:36:47,326 [RL] FEEDBACK | accuracy=0.71 state=medium action=hard correct=False reward=-1.00
+2026-05-04 01:36:49,843 [RL] DECISION | accuracy=0.71 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.39, "medium": 1.06, "hard": 0.47240000000000004}
+2026-05-04 01:36:51,331 [RL] Q-UPDATE | state=high action=medium reward=+0.70 next_state=high | Q[high][medium]: 0.6280 -> 0.7590
+2026-05-04 01:36:51,334 [RL] FEEDBACK | accuracy=0.75 state=high action=medium correct=True reward=+0.70
+2026-05-04 01:36:53,844 [RL] DECISION | accuracy=0.75 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 0.7589608, "hard": 1.3751200000000001}
+2026-05-04 01:36:59,487 [RL] Q-UPDATE | state=medium action=hard reward=-1.00 next_state=medium | Q[medium][hard]: 0.4724 -> 0.4206
+2026-05-04 01:36:59,489 [RL] FEEDBACK | accuracy=0.67 state=medium action=hard correct=False reward=-1.00
+2026-05-04 01:37:01,995 [RL] DECISION | accuracy=0.67 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.39, "medium": 1.06, "hard": 0.42056000000000004}
+2026-05-04 01:37:03,672 [RL] Q-UPDATE | state=medium action=medium reward=-0.50 next_state=medium | Q[medium][medium]: 1.0600 -> 0.9994
+2026-05-04 01:37:03,673 [RL] FEEDBACK | accuracy=0.60 state=medium action=medium correct=False reward=-0.50
+2026-05-04 01:38:01,073 [RL] Loaded Q-table from disk
+2026-05-04 01:38:40,786 [RL] Loaded Q-table from disk
+2026-05-04 01:39:42,130 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.39, "medium": 0.9994000000000001, "hard": 0.42056000000000004}
+2026-05-04 01:39:44,274 [RL] Q-UPDATE | state=high action=medium reward=+0.70 next_state=high | Q[high][medium]: 0.7590 -> 0.8768
+2026-05-04 01:39:44,275 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-04 01:39:46,778 [RL] DECISION | accuracy=1.00 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 0.87682552, "hard": 1.3751200000000001}
+2026-05-04 01:39:50,042 [RL] Q-UPDATE | state=medium action=hard reward=-1.00 next_state=medium | Q[medium][hard]: 0.4206 -> 0.3685
+2026-05-04 01:39:50,044 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-1.00
+2026-05-04 01:39:52,544 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.39, "medium": 0.9994000000000001, "hard": 0.36845000000000006}
+2026-05-04 01:39:55,408 [RL] Q-UPDATE | state=low action=medium reward=-0.50 next_state=low | Q[low][medium]: 0.4900 -> 0.4810
+2026-05-04 01:39:55,409 [RL] FEEDBACK | accuracy=0.33 state=low action=medium correct=False reward=-0.50
+2026-05-04 01:39:57,923 [RL] DECISION | accuracy=0.33 state=low -> action=easy (explore) level=beginner | Q-values={"easy": 1.0, "medium": 0.481, "hard": 0.2}
+2026-05-04 01:40:01,004 [RL] Q-UPDATE | state=medium action=easy reward=+0.30 next_state=medium | Q[medium][easy]: 0.3900 -> 0.4709
+2026-05-04 01:40:01,005 [RL] FEEDBACK | accuracy=0.50 state=medium action=easy correct=True reward=+0.30
+2026-05-04 01:40:03,507 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.47094600000000003, "medium": 0.9994000000000001, "hard": 0.36845000000000006}
+2026-05-04 01:40:06,808 [RL] Q-UPDATE | state=medium action=medium reward=+0.70 next_state=medium | Q[medium][medium]: 0.9994 -> 1.0594
+2026-05-04 01:40:06,811 [RL] FEEDBACK | accuracy=0.60 state=medium action=medium correct=True reward=+0.70
+2026-05-04 01:40:09,304 [RL] DECISION | accuracy=0.60 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.47094600000000003, "medium": 1.059406, "hard": 0.36845000000000006}
+2026-05-04 01:40:13,977 [RL] Q-UPDATE | state=medium action=medium reward=+0.70 next_state=medium | Q[medium][medium]: 1.0594 -> 1.1188
+2026-05-04 01:40:13,981 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=True reward=+0.70
+2026-05-04 01:40:16,482 [RL] DECISION | accuracy=0.67 state=medium -> action=medium (explore) level=intermediate | Q-values={"easy": 0.47094600000000003, "medium": 1.11881194, "hard": 0.36845000000000006}
+2026-05-04 01:40:29,024 [RL] Q-UPDATE | state=medium action=medium reward=+0.70 next_state=medium | Q[medium][medium]: 1.1188 -> 1.1776
+2026-05-04 01:40:29,027 [RL] FEEDBACK | accuracy=0.71 state=medium action=medium correct=True reward=+0.70
+2026-05-04 01:40:31,522 [RL] DECISION | accuracy=0.71 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.47094600000000003, "medium": 1.1776238206, "hard": 0.36845000000000006}
+2026-05-04 01:40:56,341 [RL] Q-UPDATE | state=high action=medium reward=+0.70 next_state=high | Q[high][medium]: 0.8768 -> 0.9829
+2026-05-04 01:40:56,343 [RL] FEEDBACK | accuracy=0.75 state=high action=medium correct=True reward=+0.70
+2026-05-04 01:40:58,852 [RL] DECISION | accuracy=0.75 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 0.982903768, "hard": 1.3751200000000001}
+2026-05-04 01:41:00,934 [RL] Q-UPDATE | state=high action=hard reward=+1.00 next_state=high | Q[high][hard]: 1.3751 -> 1.4614
+2026-05-04 01:41:00,935 [RL] FEEDBACK | accuracy=0.78 state=high action=hard correct=True reward=+1.00
+2026-05-04 01:41:03,441 [RL] DECISION | accuracy=0.78 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 0.982903768, "hard": 1.4613688}
+2026-05-04 01:41:09,935 [RL] Q-UPDATE | state=medium action=hard reward=-1.00 next_state=medium | Q[medium][hard]: 0.3685 -> 0.3376
+2026-05-04 01:41:09,937 [RL] FEEDBACK | accuracy=0.70 state=medium action=hard correct=False reward=-1.00
+2026-05-04 09:02:38,948 [RL] Loaded Q-table from disk
+2026-05-04 09:04:43,878 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.47094600000000003, "medium": 1.1776238206, "hard": 0.3375911438540001}
+2026-05-04 09:04:48,010 [RL] Q-UPDATE | state=low action=medium reward=-0.50 next_state=low | Q[low][medium]: 0.4810 -> 0.4729
+2026-05-04 09:04:48,015 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-04 09:04:50,512 [RL] DECISION | accuracy=0.00 state=low -> action=easy (explore) level=beginner | Q-values={"easy": 1.0, "medium": 0.4729, "hard": 0.2}
+2026-05-04 09:04:54,755 [RL] Q-UPDATE | state=medium action=easy reward=+0.30 next_state=medium | Q[medium][easy]: 0.4709 -> 0.5598
+2026-05-04 09:04:54,762 [RL] FEEDBACK | accuracy=0.50 state=medium action=easy correct=True reward=+0.30
+2026-05-04 09:04:57,259 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.559837543854, "medium": 1.1776238206, "hard": 0.3375911438540001}
+2026-05-04 09:05:07,152 [RL] Q-UPDATE | state=medium action=medium reward=+0.70 next_state=medium | Q[medium][medium]: 1.1776 -> 1.2358
+2026-05-04 09:05:07,158 [RL] FEEDBACK | accuracy=0.67 state=medium action=medium correct=True reward=+0.70
+2026-05-04 09:05:09,664 [RL] DECISION | accuracy=0.67 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.559837543854, "medium": 1.235847582394, "hard": 0.3375911438540001}
+2026-05-04 09:05:17,342 [RL] Q-UPDATE | state=high action=medium reward=+0.70 next_state=high | Q[high][medium]: 0.9829 -> 1.0861
+2026-05-04 09:05:17,347 [RL] FEEDBACK | accuracy=0.75 state=high action=medium correct=True reward=+0.70
+2026-05-04 09:05:19,834 [RL] DECISION | accuracy=0.75 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 1.0861365832, "hard": 1.4613688}
+2026-05-04 09:23:21,346 [RL] DECISION | accuracy=0.50 state=medium -> action=hard (explore) level=pro | Q-values={"easy": 0.559837543854, "medium": 1.235847582394, "hard": 0.3375911438540001}
+2026-05-04 09:23:29,142 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.559837543854, "medium": 1.235847582394, "hard": 0.3375911438540001}
+2026-05-04 09:23:43,059 [RL] Q-UPDATE | state=high action=medium reward=+0.70 next_state=high | Q[high][medium]: 1.0861 -> 1.1790
+2026-05-04 09:23:43,064 [RL] FEEDBACK | accuracy=1.00 state=high action=medium correct=True reward=+0.70
+2026-05-04 09:23:45,567 [RL] DECISION | accuracy=1.00 state=high -> action=hard (exploit) level=pro | Q-values={"easy": 0.1, "medium": 1.17904611688, "hard": 1.4613688}
+2026-05-04 09:23:50,011 [RL] Q-UPDATE | state=medium action=hard reward=-1.00 next_state=medium | Q[medium][hard]: 0.3376 -> 0.3151
+2026-05-04 09:23:50,020 [RL] FEEDBACK | accuracy=0.50 state=medium action=hard correct=False reward=-1.00
+2026-05-04 09:23:52,516 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.559837543854, "medium": 1.235847582394, "hard": 0.3150583118840601}
+2026-05-04 09:23:54,245 [RL] Q-UPDATE | state=low action=medium reward=-0.50 next_state=low | Q[low][medium]: 0.4729 -> 0.4656
+2026-05-04 09:23:54,250 [RL] FEEDBACK | accuracy=0.33 state=low action=medium correct=False reward=-0.50
+2026-05-04 09:23:56,764 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 1.0, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:24:43,652 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 1.0000 -> 0.9700
+2026-05-04 09:24:43,659 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:24:45,658 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.97, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:24:45,704 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.9700 -> 0.9403
+2026-05-04 09:24:45,710 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:24:47,245 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 09:24:47,719 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.9403, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:26:11,600 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.9403 -> 0.9109
+2026-05-04 09:26:11,606 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:26:14,542 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.9108970000000001, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:26:15,477 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 09:26:15,492 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.9109 -> 0.8818
+2026-05-04 09:26:15,497 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:26:17,551 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.8817880300000001, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:27:47,582 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.8818 -> 0.8530
+2026-05-04 09:27:47,588 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:27:50,542 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.8529701497000001, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:27:50,603 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.8530 -> 0.8244
+2026-05-04 09:27:50,608 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:27:51,768 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 09:27:53,544 [RL] DECISION | accuracy=0.33 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.8244404482030001, "medium": 0.46560999999999997, "hard": 0.2}
+2026-05-04 09:29:23,605 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.8244 -> 0.7962
+2026-05-04 09:29:23,612 [RL] FEEDBACK | accuracy=0.33 state=low action=easy correct=False reward=-0.20
+2026-05-04 09:51:18,631 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 09:52:04,547 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 11:20:59,631 [RL] DECISION | accuracy=0.50 state=medium -> action=medium (exploit) level=intermediate | Q-values={"easy": 0.559837543854, "medium": 1.235847582394, "hard": 0.3150583118840601}
+2026-05-04 11:21:05,729 [RL] Q-UPDATE | state=low action=medium reward=-0.50 next_state=low | Q[low][medium]: 0.4656 -> 0.4407
+2026-05-04 11:21:05,743 [RL] FEEDBACK | accuracy=0.00 state=low action=medium correct=False reward=-0.50
+2026-05-04 11:21:08,237 [RL] DECISION | accuracy=0.00 state=low -> action=easy (explore) level=beginner | Q-values={"easy": 0.7961960437209701, "medium": 0.4407066439348873, "hard": 0.2}
+2026-05-04 11:21:12,521 [RL] Q-UPDATE | state=low action=easy reward=-0.20 next_state=low | Q[low][easy]: 0.7962 -> 0.7682
+2026-05-04 11:21:12,529 [RL] FEEDBACK | accuracy=0.00 state=low action=easy correct=False reward=-0.20
+2026-05-04 11:21:15,032 [RL] DECISION | accuracy=0.00 state=low -> action=easy (exploit) level=beginner | Q-values={"easy": 0.7682340832837604, "medium": 0.4407066439348873, "hard": 0.2}
+2026-05-04 11:22:09,790 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 11:24:37,725 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 11:25:16,218 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 11:25:44,798 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 11:25:52,577 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 11:26:01,784 [RL] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
